@@ -1,0 +1,24 @@
+{
+  "name": "pstack",
+  "version": "0.15.51-thiru-curated.1",
+  "description": "pstack core skills (curated 12), forked for ThiruLGS. Invoke-only.",
+  "author": {
+    "name": "Lauren Tan"
+  },
+  "repository": "https://github.com/ThiruLGS/pstack",
+  "license": "MIT",
+  "skills": [
+    "./skills/why",
+    "./skills/how",
+    "./skills/architect",
+    "./skills/arena",
+    "./skills/interrogate",
+    "./skills/blast-radius",
+    "./skills/unslop",
+    "./skills/benchmark-checklist",
+    "./skills/correct",
+    "./skills/sharpen",
+    "./skills/figure-it-out",
+    "./skills/reflect"
+  ]
+}
